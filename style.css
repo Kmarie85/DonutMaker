@@ -1,0 +1,45 @@
+body{
+
+    background-color: rgb(82, 118, 99); 
+    background: linear-gradient(
+        180deg, 
+        rgba(25, 50, 100, 1) 0%,
+        rgba(253, 105, 165, 1) 100%
+    );
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+header{
+
+    #logo {
+        max-height: 8em; }
+
+    }
+
+.top-nav {
+        grid-area: nav;
+        
+}
+
+.nav-list {
+    list-style-type: none;
+    margin-left: -1%;
+    padding: 0;
+    display: flex;
+    position: sticky;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+}
+
+.bakeryLogo {
+
+    width: 100%;
+    height: 100%;
+    border-radius: 0;
+}
+
+.container {
+    display: flex;
+}
