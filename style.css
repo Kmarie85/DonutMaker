@@ -3,8 +3,8 @@
   margin: 0;
   box-sizing: border-box;
   text-decoration: none;
-  font-size: 25px;
-  color: black;
+  font-size: 80px;
+  color: whitesmoke;
 }
 
 body {
@@ -13,38 +13,45 @@ body {
     rgba(253, 105, 165, 1) 0%, 
     rgba(25, 50, 100, 1) 33%
   );
+  min-height: 100vh;
   align-items: center;
   justify-content: center;
   min-height: 100vh;
 }
 
 header {
-
-#logo {
-    max-height: 8em;
+  justify-content: space-between;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 9999;
 }
 
-.top-nav {
-  background: rgba(25, 50, 100, 1);
-  position: fixed;
-  display: flex;
-  justify-content: space-between;
-  width: 100%;
-  height: 200px;
-  z-index: 9999;
+
+#logo {
+    max-height: 5em;
 }
 
 .nav-list {
   display: flex;
   position: fixed;
   justify-content: space-evenly;
-  align-items: center;
   width: 100%;
-  list-style-type: none;
-  font-family: 'montserrat', sans-serif;
   text-decoration: none;
+  align-content: center;
+  align-items: center;
   color: whitesmoke;
+  list-style-type: none;
+  font-family: 'montserrat', sans-serif;  
+  padding: 0;
+  border-width: 14px;
+  border-style: double;
+  background: rgb(25, 50, 100);
+  border-color: rgb(47, 96, 193);
+  color: whitesmoke;
+  font-weight: bold;
 }
+/* FREDS TOP LOGO */
 
 .logo-grid-container {
   display: grid;
@@ -53,7 +60,27 @@ header {
   width: 100%;
 }
 
-.makeDonuts {
-  width: 40px;
+.bakeryLogoImg {
+  width: 4000px;
+  height: 100%;
+  margin-top: 400px;
 }
+
+
+/* CLICKER BOXES */
+
+#makeDonuts {
+  grid-area: makeDonuts;
+  width: 2000px;
+  justify-content: center;
+  line-height: 5em;
 }
+
+.autoDonuts {
+  grid-area: autoDonuts;
+  width: 2000px;
+  justify-content: center;
+  grid-area: makeDonuts;
+  line-height: 5em;
+} 
+

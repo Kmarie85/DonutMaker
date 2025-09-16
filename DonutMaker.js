@@ -1,74 +1,46 @@
-// let donutMaker = {
-//     val: 0,
-//     container: {
-//         donutCost: 0,
-//     },
-// // document.querySelectorAll(".donut-cost")
+let donutCounter = 0;
+let autoDonuts = 0;
 
-// start: function () {
-//     this.initMakeDonutsHandler();
-//     this.init
-//     )
-// }
+function incrementDonuts() {
+    donutCounter++;
+    const donutCountEle = document.querySelector("#donutCount");
+    donutCountEle.innerText= donutCounter;
+}
 
+function incrementAutoDonuts() {
+    autoDonuts++;
+    const autoDonutsEle = document.querySelector("#autoBuy");
+    autoDonutsEle.innerText= autoDonuts;
+}
 
+const updateUI = () => {
+    donuts.innerHTML = `donutCount: ${donutCount}`
+}
 
-//     function incrementDonuts() {
-//         donuts.innerHTML = parseFloat(donuts.innerHTML) + 1
-//     }
-  
+donutCount.addEventListener("click", () => {
+    donutCount +=1; 
+});
 
+autoDonuts.addEventListener("click", () => {
+    if (autoDonuts => 100) {
+        auto =- 100;
+        auto += 1;
+    }
+});
 
+    window.setInterval(() => {
+    donutCounter += auto;
+}, 1000);
 
-
-
-
-
-// const gameStateDisplay = document.querySelector('.donut-cost')
-
-// const cells = document.querySelectorAll(".cell");
-
-// const restartBtn = document.querySelector(".game-reset");
-
-// function incrementDonuts() {
-//     donuts.innerHTML = parseFloat(donuts.innerHTML) + 1
-// }
-
-
-// let isGameActive = true;
-// //Update from typing out a full blank array js equivalent to emmet "div*9"
-// let gameCells = Array(9).fill("");
-
-
-// const winMessage = () => `${currentPlayer} has won!`;
-// const tieMessage = () => `The game ends in a draw!`;
-// const playerTurnMessage = () => `It is ${currentPlayer}'s turn`;
+    window.setInterval(() => {
+    updateUI();
+}, 20);
 
 
 
 
 
-
-// const handleCellClick = (e) => {
-//     const cell = e.target;
-//     const index = parseInt(cell.dataset.cellIndex);
-
-//     if (!isGameActive || gameCells[index] !== "") return;
-
-//     updateCell(cell, index);
-
-// };
-
-// const restartGame = () => {
-//     isGameActive = true;
-//     currentPlayer = "X";
-//     gameCells = Array(9).fill("");
-//     cells.forEach(cell => cell.textContent = "");
-// };
-
-
-// cells.forEach(cell => cell.addEventListener("click", handleCellClick));
-// restartBtn.addEventListener("click", restartGame);
+// Game Loop
 
 
 
@@ -86,19 +58,30 @@
 
 
 
-// function incrementDonuts() {
-//     donuts.innerHTML = parseFloat(donuts.innerHTML) + 1
-// }
 
-// document.getElementById("donuts").innerHTML = donuts;
 
-// // const donutCountDisplay = document.querySelector("div")
 
-// // const updateDisplay = () => {
-// //     donutCountDisplay.innerHTML = donutCount
-// // }
 
-// // const clickDonut = () => {
-// //     donutCount += 1
-// //     updateDisplay()
-// // }
+
+// every setInterval, i'll increase the donut counter by however many auto-clickers I have
+// you're just going to reset all those values, and then update the HTML to those reset values, and…
+
+
+
+// need auto-clicker cost - from 100-110-121--> adds 10%
+
+// price = Math.floor(price * 1.1); This will go in the auto clicker purchasing function
+
+// we want to take those decimals an get rounded down. We don't want, you know, fractions of a donut.
+// for donutClicker. So we do this math.floor…
+
+// and math.floor will drop it to the nearest…
+// whole number.
+
+// Yeah, I mean, it's…
+// 1, 2…
+// This is the function to increment the donuts.
+// Um…
+// You'll have a function to buy an autoclicker,
+// You'll have that set interval, which just…
+// increments, if you have any auto-clickers.

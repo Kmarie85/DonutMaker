@@ -8,28 +8,39 @@
 </head>
 
 <body>
-
-<header class="top">
+<!-- <header class="nav-bar">
     
-    <nav class="top-nav">
-        <div class="navBar">
-            <ul class="nav-list">
-                <li><img src="Static/Images/Donut logo 2.png" alt="logo" id="logo"></li>
-                <li>Home</li>
-                <li>About</li>
-                <li>Inspired By</li>
-                <li>About the Developer</li>
-                <li>Contact</li>
-            </ul>
-        </div>
-    </nav>  
+<div class="header">
+    <nav>
+        <ul class="nav-list">
+            <li><img src="Static/Images/Donut logo 2.png" alt="logo" id="logo"></li>
+            <li>Home</li>
+            <li>About</li>
+            <li>Inspired By</li>
+            <li>About the Developer</li>
+            <li>Contact</li>
+        </ul>
+    </nav>
+  -->
+
+<header class="nav-bar">
+  <nav class="top-nav">
+    <ul class="nav-list">
+        <li><img src="Static/Images/Donut logo 2.png" alt="logo" id="logo" /><li>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#i">Inspired By</a></li>
+        <li><a href="#">About the Developer</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</nav>
 </header>
 
     <section>
         <!-- BAKERY LOGO  -->
         <div class="logo-grid-container">   
-            <div class="bakeryLogo">
-                <img class="bakeryLogo" src="Static/Images/Logo FB.png" alt="bakeryLogo" id="bakeryLogo">
+            <div class="bakeryLogo1">
+                <img class="bakeryLogoImg" src="Static/Images/Logo FB.png" alt="bakeryLogo" id="bakeryLogo">
             </div>
         </div> 
     </section>
@@ -39,13 +50,23 @@
     <section>
         <div class="main">
             <!-- <div class="left"> -->
-                <h3 class="donuts">Donuts: <span id="donutCost">0</span></h3>
-                    <img class= "makeDonuts" src="Static/Images/DB.png" alt="donut-Box" srcset="" onclick="incrementDonuts()">
+                <h3 class="donuts">Donuts: <span id="donutCount">0</span></h3>
+                    <img 
+                    id= "makeDonuts" 
+                    src="Static/Images/DB.png" 
+                    alt="donut-Box" 
+                    srcset="" 
+                    onclick="incrementDonuts()">
                     <!-- <span class= "donut-cost" id="makeDonuts"></span> -->   
             </div>
             <!-- <div class="right"> -->
-                <h3 class="autoBuy">Auto Buy: <span id="autobuy">0</span></h3>
-                    <img class="autoDonuts" src="Static/Images/Conveyor.png" alt="autoDonut" srcset="" onclick="incrementAutoDonuts()">
+                <h3 class="autoBuy">Auto Buy: <span id="autoBuy">0</span></h3>
+                    <img 
+                    id="autoDonuts" 
+                    src="Static/Images/Conveyor.png" 
+                    alt="autoDonut" 
+                    srcset=""
+                    onclick="incrementAutoDonuts()">
                     <!-- <span class= "auto-clicker" id="autoDonuts"></span> -->
     
     </section>
