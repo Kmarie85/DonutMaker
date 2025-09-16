@@ -1,5 +1,5 @@
 let donutCounter = 0;
-let autoDonuts = 0;
+let autoCounter = 0;
 
 function incrementDonuts() {
     donutCounter++;
@@ -8,9 +8,9 @@ function incrementDonuts() {
 }
 
 function incrementAutoDonuts() {
-    autoDonuts++;
-    const autoDonutsEle = document.querySelector("#autoBuy");
-    autoDonutsEle.innerText= autoDonuts;
+    autoCounter++;
+    const autoCounterEle = document.querySelector("#autoBuy");
+    autoCounterEle.innerText= autoCounter;
 }
 
 const updateUI = () => {
@@ -22,15 +22,15 @@ donutCount.addEventListener("click", () => {
 });
 
 autoDonuts.addEventListener("click", () => {
-    if (autoDonuts => 100) {
-        auto =- 100;
+    if (Donuts >= 100) {
+        donuts -= 100;
         auto += 1;
     }
 });
 
     window.setInterval(() => {
     donutCounter += auto;
-}, 1000);
+}, 100);
 
     window.setInterval(() => {
     updateUI();
