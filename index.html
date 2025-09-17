@@ -8,26 +8,12 @@
 </head>
 
 <body>
-<!-- <header class="nav-bar">
-    
-<div class="header">
-    <nav>
-        <ul class="nav-list">
-            <li><img src="Static/Images/Donut logo 2.png" alt="logo" id="logo"></li>
-            <li>Home</li>
-            <li>About</li>
-            <li>Inspired By</li>
-            <li>About the Developer</li>
-            <li>Contact</li>
-        </ul>
-    </nav>
-  -->
 
 <header class="nav-bar">
   <nav class="top-nav">
     <ul class="nav-list">
-        <li><img src="Static/Images/Donut logo 2.png" alt="logo" id="logo" /><li>
-        <li><a href="#">Home</a></li>
+        <!-- <li><img src="Static/Images/Donut logo 2.png" alt="logo" id="logo" /><li> -->
+        <li><a href="#"><img src="Static/Images/Donut logo 2.png" alt="logo" id="logo" /></a></li>
         <li><a href="#">About</a></li>
         <li><a href="#i">Inspired By</a></li>
         <li><a href="#">About the Developer</a></li>
@@ -48,30 +34,50 @@
 <!-- MAIN SECTION!!! -->
 
     <section>
-        <div class="main">
-            <!-- <div class="left"> -->
+        <div class="donut-container">
+                
+            <div class="donutHeading">
                 <h3 class="donuts">Donuts: <span id="donutCount">0</span></h3>
-                    <img 
+            </div>
+
+        <div class="autoHeading">
+                <h3 class="autoBuy">Auto Buy: <span id="autoBuy">0</span>
+                <br>
+                <span id="autoCost">(Auto Buy Cost: 100 Donuts)</span></h3>
+            </div>
+
+            <div class="makeDonutsImg">       
+                <img 
                     id= "makeDonuts" 
                     src="Static/Images/DB.png" 
-                    alt="donut-Box" 
-                    srcset="" 
+                    alt="makeDonuts" 
                     onclick="incrementDonuts()">
-                    <!-- <span class= "donut-cost" id="makeDonuts"></span> -->   
             </div>
-            <!-- <div class="right"> -->
-                <h3 class="autoBuy">Auto Buy: <span id="autoBuy">0</span></h3>
-                <h2>(Auto Buy Cost: 100 Donuts)</h2>
+            
+            <div class="autoDonutsImg">
                     <img 
                     id="autoDonuts" 
                     src="Static/Images/Conveyor.png" 
-                    alt="autoDonut" 
-                    srcset=""
+                    alt="autoDonuts" 
                     onclick="incrementAutoDonuts()">
-                    <!-- <span class= "auto-clicker" id="autoDonuts"></span> -->
-    
+            </div>
+        </div>
     </section>
 
+        <button class="game-restart">Restart</button>
+
+    <section class="footer">
+        <footer>
+            <ul class="footer-list">
+        <!-- <li><img src="Static/Images/Donut logo 2.png" alt="logo" id="logo" /><li> -->
+        <li><a href="#"><img src="Static/Images/Donut logo 2.png" alt="logo" id="logo" /></a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#i">Inspired By</a></li>
+        <li><a href="#">About the Developer</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+        </footer>
+    </section>    
     <script src="DonutMaker.js"></script>
     </body>
 </html>

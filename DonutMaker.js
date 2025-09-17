@@ -1,17 +1,6 @@
 let donutCounter = 0;
 let autoCounter = 0;
-
-function incrementDonuts() {
-    donutCounter++;
-    const donutCountEle = document.querySelector("#donutCount");
-    donutCountEle.innerText= donutCounter;
-}
-
-function incrementAutoDonuts() {
-    autoCounter++;
-    const autoCounterEle = document.querySelector("#autoBuy");
-    autoCounterEle.innerText= autoCounter;
-}
+let parsedDonut = parsedFloat(donuts.innerHTML);
 
 const updateUI = () => {
     donuts.innerHTML = `donutCount: ${donutCount}`
@@ -22,19 +11,39 @@ donutCount.addEventListener("click", () => {
 });
 
 autoDonuts.addEventListener("click", () => {
-    if (Donuts >= 100) {
-        donuts -= 100;
+    if (parsedDonut >= 100) {
+        parsedDonuts -= 100;
         auto += 1;
     }
 });
 
-    window.setInterval(() => {
-    donutCounter += auto;
-}, 100);
+function incrementDonuts() {
+    donutCounter++;
+        const donutCountEle = document.querySelector("#donutCount");
+    donutCountEle.innerText= donutCounter;
+}
 
-    window.setInterval(() => {
-    updateUI();
-}, 20);
+function incrementAutoDonuts() {
+    autoCounter++;
+        const autoCounterEle = document.querySelector("#autoBuy");
+    autoCounterEle.innerText= autoCounter;
+}
+
+function incrementAutoDonuts() {
+    int (price = 100);
+    price = Math.floor(price * 1.1);
+}
+
+setInterval(donutCounter, 1000); 
+
+
+// => {
+//     donutCounter += auto;
+// }, 1000);
+
+//     setInterval(() => {
+//     updateUI();
+// }, 20);
 
 
 

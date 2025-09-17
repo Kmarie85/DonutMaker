@@ -3,20 +3,19 @@
   margin: 0;
   box-sizing: border-box;
   text-decoration: none;
-  font-size: 80px;
+
   color: whitesmoke;
 }
 
 body {
   background: linear-gradient(
     to bottom, 
-    rgba(253, 105, 165, 1) 0%, 
-    rgba(25, 50, 100, 1) 33%
+    rgb(239, 54, 128, 1) 0%, 
+    rgba(25, 50, 100, 1) 55%
   );
   min-height: 100vh;
   align-items: center;
   justify-content: center;
-  min-height: 100vh;
 }
 
 header {
@@ -44,14 +43,17 @@ header {
   list-style-type: none;
   font-family: 'montserrat', sans-serif;  
   padding: 0;
-  border-width: 14px;
-  border-style: double;
-  background: rgb(25, 50, 100);
-  border-color: rgb(47, 96, 193);
+  border-width: 5px;
+  border-style:ridge;
+  background: linear-gradient(to bottom, #ef3680, #112b60);
+  /* background: rgb(25, 50, 100); */
+  border-color: rgb(25, 50, 100);
   color: whitesmoke;
   font-weight: bold;
+  font-size: 18px;
 }
-/* FREDS TOP LOGO */
+
+/* FRED'S TOP LOGO */
 
 .logo-grid-container {
   display: grid;
@@ -61,26 +63,120 @@ header {
 }
 
 .bakeryLogoImg {
-  width: 4000px;
+  width: 1250px;
   height: 100%;
-  margin-top: 400px;
+  margin-top: 100px;
 }
 
+.donut-container {
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: 20px;
+  grid-column: span 2;
+  width: 100%;
+  justify-items: center;
+  gap: 25px;
+  padding-top: 25px;
+}
 
 /* CLICKER BOXES */
 
 #makeDonuts {
   grid-area: makeDonuts;
-  width: 2000px;
+  width: 550px;
+  margin-top: -95px;
   justify-content: center;
+  align-content: center;
   line-height: 5em;
 }
 
-.autoDonuts {
-  grid-area: autoDonuts;
-  width: 2000px;
+.donuts {
+  grid-area: donuts;
   justify-content: center;
-  grid-area: makeDonuts;
+  align-content: center;
+  font-size: 35px;
+  margin-top: 20px;
+}
+
+#donutCount {
+  grid-area: donuts;
+  justify-content: center;
+  align-content: center;
+  font-size: 35px;
+}
+
+#autoDonuts {
+  grid-area: autoDonutsImg;
+  width: 710px;
+  margin-top: 38px;
+  justify-content: center;
   line-height: 5em;
+  align-content: center;
 } 
+
+.autoBuy {
+  grid-area: autoBuy;
+  justify-content: center;
+  font-size: 35px;
+  margin-top: 20px;
+  text-align: center;
+}
+
+#autoBuy {
+  grid-area: autoBuy;
+  justify-content: center;
+  align-content: center;
+  font-size: 35px;
+  text-align: center;
+}
+
+#autoCost {
+  grid-area: autoBuy;
+  justify-content: center;
+  font-size: 25px;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.game-restart {
+  display: block;
+  justify-content: center;
+  align-items: center;
+  width: fit-content;
+  margin: 0 auto;
+  margin-bottom: 150px;
+  padding: 1em;
+  border-radius: 8px;
+  border: none;
+  background-color: rgba(253, 105, 165);
+  background: #fd69a5;
+  border-width: 6px;
+  border-style:ridge;
+  border-color: rgb(25, 50, 100);
+  font-family: monospace;
+  color: whitesmoke;
+}
+
+.game-restart:hover {
+  cursor: pointer;
+  outline: 2px solid #493843;
+}
+
+.footer-list{
+  display: flex;
+  position: sticky;
+  justify-content:space-evenly;
+  width: 100%;
+  text-decoration: none;
+  align-content: center;
+  align-items: center;
+  color: whitesmoke;
+  list-style-type: none;
+  font-family: 'montserrat', sans-serif;  
+  border-width: 5px;
+  border-style: ridge;
+  background: linear-gradient(to right, #112b60, #ef3680, #193264);
+  border-color: rgb(244, 139, 181);
+  font-size: 12px;
+}
 
