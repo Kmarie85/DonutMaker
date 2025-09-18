@@ -3,7 +3,6 @@
   margin: 0;
   box-sizing: border-box;
   text-decoration: none;
-
   color: whitesmoke;
 }
 
@@ -26,31 +25,75 @@ header {
   z-index: 9999;
 }
 
-
 #logo {
     max-height: 5em;
 }
 
-.nav-list {
-  display: flex;
-  position: fixed;
-  justify-content: space-evenly;
+.top-nav {
+  background: linear-gradient(to bottom, #ef3680, #112b60);
   width: 100%;
-  text-decoration: none;
-  align-content: center;
+  display: flex;
   align-items: center;
-  color: whitesmoke;
-  list-style-type: none;
-  font-family: 'montserrat', sans-serif;  
-  padding: 0;
+  position: fixed;
+  justify-content: space-between;
+  padding: 0 8%;
   border-width: 5px;
   border-style:ridge;
-  background: linear-gradient(to bottom, #ef3680, #112b60);
-  /* background: rgb(25, 50, 100); */
   border-color: rgb(25, 50, 100);
+}
+
+.top-nav ul {
+  display: inline-flex;
+  list-style-type: none;
+  text-decoration: none;
   color: whitesmoke;
-  font-weight: bold;
-  font-size: 18px;
+}
+
+.top-nav ul li {
+  list-style: none;
+  position: relative;
+  padding: 15px;
+  width: 120px;
+  margin: 15px;
+}
+
+.top-nav ul li a {
+  color: whitesmoke;
+  text-decoration: none; 
+}
+
+.top-nav ul li a:hover {
+  color: whitesmoke;
+  background: #ef3680;
+  border-width: 15px;
+  border-radius: 5px;
+}
+
+.top-nav ul li ul {
+  display: block;
+  position: absolute;
+}
+
+.sub-menu {
+  display:  none;
+  color: whitesmoke;
+}
+
+.top-nav .fa {
+  margin-right: 8px;
+}
+
+.top-nav ul li:hover .sub-menu{
+  display: block;
+  position: absolute;
+  background:rgb(25, 50, 100);
+  margin-left: -30px;
+}
+
+.top-nav ul li:hover {
+  background: #112b60;
+  border-radius: 8px;
+  border-width: 2px;
 }
 
 /* FRED'S TOP LOGO */
@@ -75,6 +118,8 @@ header {
   grid-column: span 2;
   width: 100%;
   justify-items: center;
+  align-items: center;
+  align-content: center;
   gap: 25px;
   padding-top: 25px;
 }
@@ -84,7 +129,7 @@ header {
 #makeDonuts {
   grid-area: makeDonuts;
   width: 550px;
-  margin-top: -95px;
+  margin-top: -115px;
   justify-content: center;
   align-content: center;
   line-height: 5em;
@@ -93,22 +138,23 @@ header {
 .donuts {
   grid-area: donuts;
   justify-content: center;
-  align-content: center;
+  text-align: center;
   font-size: 35px;
-  margin-top: 20px;
+  margin-top: 50px;
 }
 
-#donutCount {
+#donutSubheading {
   grid-area: donuts;
   justify-content: center;
-  align-content: center;
-  font-size: 35px;
+  font-size: 15px;
+  margin-top: 20px;
+  text-align: center;
 }
 
 #autoDonuts {
   grid-area: autoDonutsImg;
   width: 710px;
-  margin-top: 38px;
+  margin-top: -35px;
   justify-content: center;
   line-height: 5em;
   align-content: center;
@@ -118,7 +164,7 @@ header {
   grid-area: autoBuy;
   justify-content: center;
   font-size: 35px;
-  margin-top: 20px;
+  margin-top: 50px;
   text-align: center;
 }
 
@@ -130,10 +176,18 @@ header {
   text-align: center;
 }
 
-#autoCost {
+#autoCostSubheading {
   grid-area: autoBuy;
   justify-content: center;
-  font-size: 25px;
+  font-size: 20px;
+  margin-top: 20px;
+  text-align: center;
+}
+
+#autoCostSubheading2 {
+  grid-area: autoBuy;
+  justify-content: center;
+  font-size: 15px;
   margin-top: 20px;
   text-align: center;
 }
@@ -178,5 +232,7 @@ header {
   background: linear-gradient(to right, #112b60, #ef3680, #193264);
   border-color: rgb(244, 139, 181);
   font-size: 12px;
+  
 }
+
 
