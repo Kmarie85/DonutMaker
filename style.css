@@ -105,7 +105,7 @@ header {
   font-size: 35px;
 }
 
-#autoMakeDonuts {
+#autoDonuts {
   grid-area: autoDonutsImg;
   width: 710px;
   margin-top: 38px;
@@ -122,7 +122,7 @@ header {
   text-align: center;
 }
 
-#autoBuyCount {
+#autoBuyCost {
   grid-area: autoBuy;
   justify-content: center;
   align-content: center;

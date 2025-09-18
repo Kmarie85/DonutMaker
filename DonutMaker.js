@@ -1,38 +1,36 @@
 let donutCounter = 0;
-let autoCounter = 0;
+let autoDonuts = 0;
+
+let autoBuyCost = 0;
+let autoDonutCost = 100;
 
 function incrementDonuts() {
     donutCounter++;
-    const donutCountEle = document.querySelector("#donutCounter");
-    donutCountEle.innerText= donutCounter;
+    const donutCounterEle = document.querySelector("#donutCounter");
+    donutCounterEle.innerHTML= donutCounter;
 }
 
 function incrementAutoDonuts() {
-    autoCounter++;
-    const autoCounterEle = document.querySelector("#autoBuyCount");
-    autoCounterEle.innerText= autoCounter;
-}
+    autoDonuts++;
+    const autoDonutCostEle = document.querySelector("#autoBuyCost");
+    autoDonutCostEle.innerHTML= Math.round(autoDonutCost*1.1); 
+};
 
-const updateUI = () => {
-    donuts.innerHTML = `donutCount: ${donutCounter}`
-}
-
-donutCounter.addEventListener("click", () => {
-    makeDonuts +=1; 
+donutCounter.addEventListener(`click`, function() {
+    donutCounter +=1; 
+    displayDonutCounterAmt()
 });
 
-autoMakeDonuts.addEventListener("click", () => {
-    if (donutCounter >= 100) {
-        donutCounter -= 100;
-        autoBuyCount += 1;
-    }
+autoDonutCost.addEventListener(`click`,function(){
+    if (autoBuyCost >= autoDonutCost){
+    autoBuyCost >= autoDonutCost
+    autoBuyCost -= autoDonutCost
+    autoDonutCost*=1.1
+        displayAutoBuyCost();
+}
+else{ 
+    alert("Not enough cookies!");
+}
 });
 
-    window.setInterval(() => {
-    donutCounter += auto;
-}, 100);
-
-    window.setInterval(() => {
-    updateUI();
-}, 20);
-
+setInterval(activateAutoClickers,1000);
