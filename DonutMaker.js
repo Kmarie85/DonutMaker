@@ -31,18 +31,27 @@ else{
     alert("Not enough cookies!");
 }
 
+document.querySelector('.game-restart').addEventListener(`click`, function(){
+    autoBuyCost = 0;
+    donutCounter = 0;
+    
+});
+
 setInterval(function() {
     donutCounter += autoDonuts
     incrementDonuts()
 }, 1000);
 
+
+
+
+
+
+
 }
 
-const gameRestart = document.getElementById(`game`) => {
-    isGameActive = true;
-    currentPlayer = "X";
-    gameCells = Array(9).fill("");
-    gameStateDisplay.textContent = playerTurnMessage();
-    cells.forEach(cell => cell.textContent = "");
-};
+
+
+
+// document.getElementById("game-restart").onclick = function(){
 
