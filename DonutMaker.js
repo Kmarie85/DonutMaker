@@ -10,25 +10,30 @@ function incrementDonuts() {
 }
 
 function purchaseAutoClicker() {
-    if (donutCounter >= costToBuyAutoClicker){
-        donutCounter -= costToBuyAutoClicker
+    if (donutCounter >= costToBuyAutoClicker) {
+        donutCounter -= costToBuyAutoClicker;
+        numberOfAutoClickersOwned++;
             const costToBuyAutoClickerEle = document.querySelector("#autoBuyCost");
             costToBuyAutoClickerEle.innerHTML = Math.round(costToBuyAutoClicker *= 1.1); 
+            const autoClickersPurchasedEle = document.querySelector("#autoClickersPurchased");
+                autoClickersPurchasedEle.innerHTML = numberOfAutoClickersOwned;
 
-}
-    else{ 
-        alert("Not enough cookies!");
-}
-}
+        }
+    }
 
-autoBuyCost.addEventListener("click", () => {
-    costToBuyAutoClicker += 1;
-})
+document.querySelector("#autoClickerButton").addEventListener('click', purchaseAutoClicker);
+
+document.querySelector("#autoClickersPurchased").addEventListener('click', purchaseAutoClicker);
 
 document.querySelector(".restartbtn").addEventListener(`click`, function(){
-    costToBuyAutoClicker = 100;
     donutCounter = 0;
+    costToBuyAutoClicker = 100;
     numberOfAutoClickersOwned = 0;
+    autoClickersPurchased = 0;
+
+    document.querySelector("#donutCounter").innerHTML = Math.round(donutCounter)
+    document.querySelector("#autoClickersPurchased").innerHTML = numberOfAutoClickersOwned
+    document.querySelector("#autoBuyCost").innerHTML = Math.round(costToBuyAutoClicker)
 });
 
 setInterval(function() {
