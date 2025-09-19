@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Donut Maker</title>
+    <link href="https://fonts.googleapis.com/css2?family=Charm&family=Shadows+Into+Light+Two&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -46,26 +47,27 @@
         </div> 
     </section>
 
-    <!-- <section>
-        <div class="aboutFred">
+    <section>
+        <div class="about-fred-container">
             <p>
                 Fred is a retired Baker from the shores of Lake Erie, Ohio. He took over his 
                 family's business when he was just 17 years old. He has had a deep passion for 
                 donut making simply because he loves to see other people smile. His life purpose 
                 has been to bring joy to the world through amazing sweetness, tickling the senses 
                 and bringing the child inside everyone alive. 
-
+            </p>
+                <br>
+            <p>    
                 A message from Fred:
                 It has been my pleasure to serve each of you and I hope that you continue to always 
-                
-                 is tired of making real donuts and is ready to retire. 
-                He needs our help to keep his love of donuts alive. He wants you to 
-                create a game that uses button clicks to create virtual donuts for 
-                the world to enjoy. It's always "Time to make the Donuts" and Fred 
-                is too busy to give us guidance on how to implement these requirements.
-            </p> -->
-        <!-- </div>
-    </section> -->
+                remember that it is 
+            </p>
+                <br>
+            <h3>ALWAYS TIME TO MAKE THE DONUTS!!</h3>
+
+           
+        </div>
+    </section>
 <!-- MAIN SECTION!!! -->
 
     <section>
@@ -95,10 +97,15 @@
                     id="autoDonuts" 
                     src="Static/Images/Conveyor.png" 
                     alt="autoDonuts" 
-                    onclick="incrementAutoDonuts()">
+                    onclick="purchaseAutoClicker()">
             </div>
         </div>
     </section>
+
+    <div class="autoDonutClickCount">
+        <h3 class="autoClickersPurchased">You have purchased <span id="autoClickersPurchased"> 0 </span> AUTO CLICKERS!</h3>
+        <p>HINT: Use these before restarting your game!</p>
+    </div>
 
     <div class="game-restart">
         <button class="restartbtn">Restart</button>

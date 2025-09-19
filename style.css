@@ -17,6 +17,12 @@ body {
   justify-content: center;
 }
 
+.shadows-into-light-two-regular {
+  font-family: "Shadows Into Light Two", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
 header {
   justify-content: space-between;
   position: fixed;
@@ -134,6 +140,35 @@ header {
   margin-top: 100px;
 }
 
+.about-fred-container {
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  text-align: center;
+  font-family: "Shadows Into Light Two", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.about-fred-container p {
+  font-size: 25px;
+  padding-right: 12%;
+  padding-left: 12%;
+  background: linear-gradient(to bottom, #f5f50a, #3cb12c);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.about-fred-container h3 {
+  font-size: 55px;
+  font-weight: bolder;
+  background: linear-gradient(to bottom, #ffffff, #f016f4);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+
 .donut-container {
   display: grid;
   grid-template-columns: auto auto;
@@ -213,6 +248,23 @@ header {
   font-size: 15px;
   margin-top: 20px;
   text-align: center;
+}
+
+.autoDonutClickCount {
+  grid-area: donuts;
+  justify-content: center;
+  text-align: center;
+  font-size: 20px;
+  margin-top: 50px;
+}
+
+.autoDonutClickCount p {
+  grid-area: donuts;
+  justify-content: center;
+  text-align: center;
+  font-size: 20px;
+  margin-top: 5px;
+  margin-bottom: 20px;
 }
 
 .restartbtn {

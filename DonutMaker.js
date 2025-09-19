@@ -1,44 +1,86 @@
 let donutCounter = 0;
-let autoDonuts = 0;
-let autoBuyCost = 100;
+let numberOfAutoClickersOwned = 0;
+let costToBuyAutoClicker = 100; 
 
-function updateDonutCounter() {
-    donutCounter.innerText = "You have " + donutCounter + "donuts!"
-}
-
-function updateAutoBuyCost() {
-    autoBuyCost.innerText = "Auto Buy " + autoBuyCost + "donuts!"
-}
 
 function incrementDonuts() {
     donutCounter++;
     const donutCounterEle = document.querySelector("#donutCounter");
-    donutCounterEle.innerHTML= donutCounter;
-        donutCounter.innerText = Math.round(donutCounter); 
-    updateDonutCounter()
+        donutCounterEle.innerHTML = Math.round(donutCounter); 
 }
 
-function incrementAutoDonuts() {
-    if (donutCounter >= autoBuyCost){
-        donutCounter -= autoBuyCost
-            const autoBuyCostEle = document.querySelector("#autoBuyCost");
-            autoBuyCostEle.innerHTML = Math.round(autoBuyCost *= 1.1); 
-        updateAutoBuyCost()
-
-        incrementDonuts()
-}
-else{ 
-    alert("Not enough cookies!");
-}
+function purchaseAutoClicker() {
+    if (donutCounter >= costToBuyAutoClicker){
+        donutCounter -= costToBuyAutoClicker
+            const costToBuyAutoClickerEle = document.querySelector("#autoBuyCost");
+            costToBuyAutoClickerEle.innerHTML = Math.round(costToBuyAutoClicker *= 1.1); 
 
 }
+    else{ 
+        alert("Not enough cookies!");
+}
+}
+
+autoBuyCost.addEventListener("click", () => {
+    costToBuyAutoClicker += 1;
+})
 
 document.querySelector(".restartbtn").addEventListener(`click`, function(){
-    autoBuyCost = 100;
+    costToBuyAutoClicker = 100;
     donutCounter = 0;
+    numberOfAutoClickersOwned = 0;
 });
 
 setInterval(function() {
-    donutCounter += autoDonuts
-setInterval(incrementDonuts())
+    donutCounter += numberOfAutoClickersOwned
+    const donutCounterEle = document.querySelector("#donutCounter");
+    donutCounterEle.innerHTML= Math.round(donutCounter);
 }, 1000);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// document.querySelector("autoClickersPurchased").addEventListener("click", function () {
+//     costToBuyAutoClicker = costToBuyAutoClicker + 1;
+
+// } )
+            // update how many clickers are owned
+            // update donutcounter html element to new donutcounter js variable 
+
+
+
+
+
+
+
+
+
