@@ -1,5 +1,5 @@
 let donutCounter = 0;
-let autoDonuts = 1;
+let autoDonuts = 0;
 let autoBuyCost = 100;
 
 function updateDonutCounter() {
@@ -31,27 +31,14 @@ else{
     alert("Not enough cookies!");
 }
 
-document.querySelector('.game-restart').addEventListener(`click`, function(){
-    autoBuyCost = 0;
+}
+
+document.querySelector(".restartbtn").addEventListener(`click`, function(){
+    autoBuyCost = 100;
     donutCounter = 0;
-    
 });
 
 setInterval(function() {
     donutCounter += autoDonuts
-    incrementDonuts()
+setInterval(incrementDonuts())
 }, 1000);
-
-
-
-
-
-
-
-}
-
-
-
-
-// document.getElementById("game-restart").onclick = function(){
-
